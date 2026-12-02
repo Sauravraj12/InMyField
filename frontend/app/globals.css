@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fcfcf9;
+  --foreground: #19231f;
+  --muted: #68746d;
+  --line: #e5e9e4;
+  --accent: #087c57;
+}
+
+.dark {
+  --background: #101713;
+  --foreground: #f2f5f0;
+  --muted: #a0aca4;
+  --line: #29362f;
+  --accent: #57d5a0;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-dm-sans), sans-serif;
+}
+
+.font-heading {
+  font-family: var(--font-playfair), serif;
+}
+
+.font-mono {
+  font-family: var(--font-jetbrains), monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: #c9efde;
+  color: #19231f;
+}
+
+.hero-grid {
+  background-image: linear-gradient(to right, rgb(8 124 87 / 4%) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(8 124 87 / 4%) 1px, transparent 1px);
+  background-size: 46px 46px;
+}
+
+.dark .hero-grid {
+  background-image: linear-gradient(to right, rgb(87 213 160 / 5%) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(87 213 160 / 5%) 1px, transparent 1px);
+}

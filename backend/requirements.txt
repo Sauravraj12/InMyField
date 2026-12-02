@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+pymongo>=4.10
+pydantic>=2.10
+pydantic-settings>=2.7
+email-validator>=2.2
+python-jose[cryptography]>=3.3
